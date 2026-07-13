@@ -1,5 +1,5 @@
 tensorflow<2.16
-keras<2.16
+keras<3.16
 tensorboard
 scikit-learn
 seqeval
@@ -16,7 +16,7 @@ nltk
 pandas
 datasets >= 1.13.3
 fire
-pytest<8.0.1
+pytest<9.1.2
 conllu
 sentencepiece != 0.1.92
 protobuf
